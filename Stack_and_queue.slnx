@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Stack_and_queue/Stack_and_queue.vcxproj" Id="3a5ac1d9-ffed-42d2-bbc8-fdb476351dd5" />
+</Solution>
